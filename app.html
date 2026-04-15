@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>Norwegian Guessing Game</title>
+		<link rel="stylesheet" href="css/styles.css">
+		<link rel="stylesheet" href="css/game.css">
+	</head>
+	<body>
+		<main class="container">
+			<section id="guess-game" class="game">
+				<h1>Norsk Gjettingsspill</h1> <!--Norwegian Guessing Game-->
+				<p class="instructions">Det er digg å være Norsk. Guess the English meaning and press Gå or Enter.</p>
+				<div id="word" class="word">...</div>
+				<form id="guess-form" class="guess-form" autocomplete="off">
+					<input id="guess-input" name="guess" type="text" placeholder="Enter English meaning" aria-label="Your guess">
+					<button id="guess-btn" type="submit">Gå</button>
+				</form>
+				<div id="feedback" class="feedback" aria-live="polite"></div>
+				<div id="score" class="score"></div>
+				<button id="hint-btn" type="button" class="hint" aria-label="Show hint">Hint</button>
+				<button id="retry-btn" type="button" class="retry" aria-label="Retry game">Igjen (Retry)</button>  <!--Retry button-->
+                <a href="index.html" target="_blank" class="gohome">Ha Det Bra! (Head Home)</a>
+			</section>
+		</main>
+
+		<script src="js/scripts.js"></script>
+	</body>
+</html>

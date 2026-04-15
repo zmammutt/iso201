@@ -1,0 +1,124 @@
+/* Guessing game styles */
+.game {
+  max-width: 640px;
+  margin: 3rem auto;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px (16,24,40,0.06);
+  text-align: center;
+}
+
+/* page background */
+body {
+  background-image: url('../images/pulpit_rock.jpg'); /*Background image of Pulpit Rock in Norway*/
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+
+.game h1 {
+  color: white;
+}
+
+.game .word {
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 1rem 0;
+  color: #00205B;
+}
+.guess-form {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+  margin-bottom: 0.75rem;
+}
+.guess-form input[type="text"] {
+  flex: 1 1 320px;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid rgba(0,0,0,0.12);
+  border-radius: 6px;
+}
+.guess-form button {
+  padding: 0.5rem 0.9rem;
+  border: none;
+  background: #ba0c2f;
+  color: white;
+  border-radius: 6px;
+}
+.feedback {
+  min-height: 1.25rem;
+  margin-bottom: 0.5rem;
+  overflow: hidden;
+
+}
+.hint-feedback {
+  background-color: #ffffff;
+  border: 1px solid rgba(0,0,0,0.08);
+  border-radius: 6px;
+  padding: 0.25rem 0.5rem;
+  width: fit-content;
+  text-align: center;
+  display: block;
+  margin: 0 auto;
+}
+.feedback.correct { color: #00205B;
+  background-color: #ffffff;
+  border: 1px solid rgba(0,0,0,0.08);
+  border-radius: 6px;
+  padding: 0.25rem 0.5rem;
+  width: fit-content;
+  text-align: center;
+  display: block;
+  margin: 0 auto;
+
+}
+
+.feedback.wrong {
+    color: #ba0c2f;
+    background-color: #ffffff;
+    border: 1px solid rgba(0,0,0,0.08);
+    border-radius: 6px;
+    padding: 0.25rem 0.5rem;
+    width: fit-content;
+    text-align: center;
+  display: block;
+  margin: 0 auto;
+
+}
+.score { color: #ffffff; font-size: 0.95rem; }
+
+.retry {
+  margin-top: 0.5rem;
+  padding: 0.45rem 0.8rem;
+  border: 1px solid rgba(0,0,0,0.08);
+  background: #fff;
+  color: #00205B;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.retry:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+
+.hint {
+  margin-top: 0.5rem;
+  padding: 0.45rem 0.8rem;
+  border: 1px solid rgba(0,0,0,0.08);
+  background: #fff;
+  color: #BA0C2F;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.hint:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+
+.gohome {
+  margin-left: 0.5rem;
+  margin-top: 0.5rem;
+  padding: 0.45rem 0.8rem;
+  border: 1px solid rgba(0,0,0,0.08);
+  background: #fff;
+  color: #BA0C2F;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.gohome:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.06); }

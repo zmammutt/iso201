@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me - Zachary Memmott</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        
+        /* Navigation */
+        nav {
+            background-color: #333;
+            padding: 1rem 2rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-right: 2rem;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        nav a:hover {
+            color: #64a19d;
+        }
+        
+        nav a.active {
+            color: #64a19d;
+            border-bottom: 2px solid #64a19d;
+            padding-bottom: 0.5rem;
+        }
+        
+        /* Banner */
+        .banner {
+            width: 100%;
+            height: 400px;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .banner img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        /* Header */
+        header {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('images/meg_pa_toppen.JPG');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 4rem 2rem;
+            text-align: center;
+        }
+        
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        header p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        /* Main Content */
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        
+        section {
+            margin-bottom: 3rem;
+        }
+        
+        h2 {
+            color: #333;
+            margin-bottom: 1rem;
+            border-bottom: 2px solid #64a19d;
+            padding-bottom: 0.5rem;
+        }
+        
+        .interests-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        
+        .interest-card {
+            background: #f9f9f9;
+            padding: 1.5rem;
+            border-left: 4px solid #64a19d;
+            border-radius: 5px;
+        }
+        
+        .interest-card h3 {
+            color: #64a19d;
+            margin-bottom: 0.5rem;
+        }
+        
+        .interest-card ul {
+            margin-left: 1.5rem;
+        }
+        
+        .interest-card li {
+            margin-bottom: 0.3rem;
+        }
+        
+        /* Portfolio/Gallery Section */
+        .portfolio {
+            background: #f0f0f0;
+            padding: 2rem;
+            border-radius: 8px;
+        }
+        
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+        
+        .gallery-item {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .gallery-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+        
+        .gallery-item img {
+            width: 100%;
+            height: 300px;
+            object-fit: contain;
+            background: white;
+        }
+        
+        .gallery-caption {
+            padding: 1rem;
+            text-align: center;
+            background: white;
+        }
+        
+        .placeholder {
+            background: #ddd;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #999;
+            font-size: 0.9rem;
+        }
+        
+        /* Footer Links */
+        .footer-info {
+            background: #f9f9f9;
+            padding: 1.5rem;
+            border-radius: 5px;
+            text-align: center;
+            margin-top: 2rem;
+        }
+        
+        .footer-info a {
+            color: #64a19d;
+            text-decoration: none;
+            margin: 0 1rem;
+        }
+        
+        .footer-info a:hover {
+            text-decoration: underline;
+        }
+        
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+            
+            nav a {
+                margin-right: 1rem;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html" class="active">About Me</a>
+        <a href="resume.html">Resume</a>
+        <a href="app.html">Norsk Gjettingsspill</a>
+    </nav>
+
+    <!-- Header -->
+    <header>
+        <h1>Zachary Memmott</h1>
+        <p>Dedicated to learning, growth, and building genuine connections</p>
+    </header>
+
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Who Am I Section -->
+        <section id="bio">
+            <h2>Who Am I</h2>
+            <p>
+                I am a student passionate about learning business, Norwegian language and culture, and how to build true connections with people. I believe in the power of combining technology with human interaction to create meaningful experiences. I'm driven by curiosity, personal growth, and helping others achieve their goals.
+            </p>
+        </section>
+
+        <!-- My Interests & What I Do -->
+        <section id="interests">
+            <h2>My Interests & What I Do</h2>
+            <div class="interests-grid">
+                <div class="interest-card">
+                    <h3>Outdoor Recreation</h3>
+                    <p>I'm passionate about staying active and exploring the outdoors:</p>
+                    <ul>
+                        <li>Hockey (Tusks Up!)</li>
+                        <li>Hiking and Trekking</li>
+                        <li>Camping and Nature Exploration</li>
+                    </ul>
+                </div>
+                
+                <div class="interest-card">
+                    <h3>Business & Technology</h3>
+                    <p>I focus on the intersection of business and human connection:</p>
+                    <ul>
+                        <li>International Business</li>
+                        <li>Technology Innovation</li>
+                        <li>Maintaining Human Connections in Digital World</li>
+                    </ul>
+                </div>
+                
+                <div class="interest-card">
+                    <h3> Norwegian Culture & Language</h3>
+                    <p>Deeply engaged with Norwegian heritage and language:</p>
+                    <ul>
+                        <li>Norwegian Language Learning</li>
+                        <li>Cultural Studies</li>
+                        <li>Community Engagement</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+                <!-- Portfolio/Gallery Section -->
+                <section class="portfolio">
+                    <h2>Portfolio & Gallery</h2>
+                    <p>Check out my favorite pictures I've taken:</p>
+                <div class="gallery-item">
+            <img src="images/cabin.jpg" alt="Hytte i skogen">
+            <div class="gallery-caption">
+                <strong>Hytte i skogen</strong>
+                <p>A cozy cabin nestled in the Wasatch Mountains</p>
+            </div>
+        </div>
+
+                <!-- Bison -->
+                <div class="gallery-item">
+                    <img src="images/bison.jpg" alt="Bison in the wild">
+                    <div class="gallery-caption">
+                        <strong>Kings of Yellowstone</strong>
+                        <p>A Bison wanted to get a picture</p>
+                    </div>
+                </div>
+                
+                <!-- Sunset-->
+                <div class="gallery-item">
+                    <img src="images/sunset.jpeg" alt="Sunset over the mountains">
+                    <div class="gallery-caption">
+                        <strong>Sunset in the Mountains</strong>
+                        <p>A breathtaking sunset view from the Wasatch Mountains</p>
+                    </div>
+                </div>
+                
+                <!-- Bronco -->
+                <div class="gallery-item">
+                    <img src="images/bronco.jpg" alt="Bronco in the wild">
+                    <div class="gallery-caption">
+                        <strong>Bronco in the Wild</strong>
+                        <p>A Ford Bronco Sport in its natural habitat</p>
+                    </div>
+                </div>
+        </section>
+
+</div> <!-- closes .gallery -->
+</section>
+
+        <!-- Link back -->
+        <section class="footer-info">
+            <h2>Explore</h2>
+            <p>Here are some other pages you might like:</p>
+            <div style="margin-top: 1rem;">
+                <a href="index.html">Home</a>
+                <a href="resume.html">Resume</a>
+                <a href="app.html">Norsk Gjettingsspill</a>
+            </div>
+        </section>
+    </div>
+
+        </ol>
+
+</p>
+
+</body>
+</html>
